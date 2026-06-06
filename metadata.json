@@ -1,0 +1,6 @@
+{
+  "name": "GoldCRM Pro",
+  "description": "Plataforma SaaS profissional de alta precisão para captação, avaliação, negociação e compradora de ouro, joias e metais preciosos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

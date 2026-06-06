@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Precision Gold Palette for GoldCRM Pro */
+  --color-amber-50: #FCF9EE;
+  --color-amber-100: #F7F0D4;
+  --color-amber-200: #EFE1A9;
+  --color-amber-300: #E6CE78;
+  --color-amber-400: #E2BC4B;
+  --color-amber-500: #D4AF37; /* Sleek Interface Signature Gold */
+  --color-amber-600: #B38E1B;
+  --color-amber-700: #8A6D3B; /* Deep Rich Brass/Burnished Gold */
+  --color-amber-800: #6B522A;
+  --color-amber-900: #4B381A;
+  --color-amber-950: #291C09;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Sleek Interface Theme: Unified Dark Mode */
+.dark body {
+  background-color: #0C0C0C !important;
+  color: #E2E8F0 !important;
+}
+
+/* Force dark mode canvas styles across workspace containers */
+.dark .bg-\[\#090d16\] {
+  background-color: #0C0C0C !important;
+}
+
+.dark .dark\:bg-\[\#090d16\] {
+  background-color: #0C0C0C !important;
+}
+
+.dark .bg-slate-950 {
+  background-color: #0C0C0C !important;
+}
+
+.dark .dark\:bg-slate-950 {
+  background-color: #0C0C0C !important;
+}
+
+/* Panel Backgrounds: Deep Slate / Graphite (#16191F) */
+.dark .bg-white {
+  background-color: #16191F;
+}
+
+.dark .bg-slate-50 {
+  background-color: #0C0C0C;
+}
+
+.dark .bg-\[\#111827\] {
+  background-color: #16191F !important;
+}
+
+.dark .dark\:bg-\[\#111827\] {
+  background-color: #16191F !important;
+}
+
+.dark .bg-\[\#0f172a\] {
+  background-color: #16191F !important;
+}
+
+.dark .dark\:bg-\[\#0f172a\] {
+  background-color: #16191F !important;
+}
+
+.dark .bg-slate-900 {
+  background-color: #16191F !important;
+}
+
+.dark .dark\:bg-slate-900 {
+  background-color: #16191F !important;
+}
+
+/* Controls and input areas overrides for Dark */
+.dark input, 
+.dark select, 
+.dark textarea {
+  background-color: #0C0C0C !important;
+  border-color: #1E293B !important;
+  color: #FFFFFF !important;
+}
+
+.dark input:focus, 
+.dark select:focus, 
+.dark textarea:focus {
+  border-color: #D4AF37 !important;
+  outline: none;
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Fine-wire borders (#1E293B) */
+.dark .border-slate-200 {
+  border-color: #1E293B !important;
+}
+
+.dark .dark\:border-slate-800 {
+  border-color: #1E293B !important;
+}
+
+.dark .dark\:border-slate-800\/80 {
+  border-color: rgba(30, 41, 59, 0.8) !important;
+}
+
+.dark .border-slate-100 {
+  border-color: #1E293B !important;
+}
+
+.dark .dark\:border-slate-700 {
+  border-color: #1E293B !important;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 99px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #1E293B !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37 !important;
+}
+
+/* Theme gradients and aesthetics Helpers */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #8A6D3B 100%) !important;
+}
+
+.bg-gold-gradient-hover:hover {
+  background: linear-gradient(135deg, #8A6D3B 0%, #D4AF37 100%) !important;
+}
+
+.text-gold {
+  color: #D4AF37 !important;
+}
+
+.border-gold {
+  border-color: rgba(212, 175, 55, 0.3) !important;
+}
+
+.border-gold:hover {
+  border-color: #D4AF37 !important;
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
